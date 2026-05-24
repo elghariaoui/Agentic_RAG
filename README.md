@@ -51,7 +51,6 @@
 - Si `langgraph` n'est pas reconnu, vérifiez que l'environnement virtuel est activé et que `langgraph-cli` est installé dans cet environnement.
 - Pour exécuter les installations depuis `pyproject.toml`, utilisez `pip install -e .` depuis la racine du projet.
 
-Si vous voulez, j'ajoute une section "Configuration des clés" ou des exemples d'utilisation de `agentic_rag.py`.
 
 **RAF (Flux de Retrieval & Agent)**
 - **But :** centraliser la recherche documentaire (retrieval) puis laisser un agent utiliser les résultats pour générer des réponses enrichies.
@@ -113,9 +112,6 @@ run_agent("Quelle est la procédure pour X ?")
 
 ---
 
-Si vous voulez, j'ajoute maintenant :
-- exemples concrets (scripts) pour `index_documents` et `run_agent`, ou
-- une section `Configuration avancée` montrant la création d'un pipeline LangChain complet.
 
 **LangSmith (suivi et débogage des runs)**
 - **Rôle :** LangSmith permet de tracer les runs, prompts, réponses, appels d'outils et échanges de l'agent pour faciliter le debug et l'analyse des performances.
